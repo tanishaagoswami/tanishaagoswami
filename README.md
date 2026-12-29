@@ -1,7 +1,3 @@
-## Hi there 👋
-
-<!--
-**tanishaagoswami/tanishaagoswami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Hi there! 👋 I'm Tanishaa Goswami
 
@@ -18,5 +14,4 @@ Hi there! 👋 I'm Tanishaa Goswami
 📫 Feel free to connect with me and explore my journey!
 
 ✨ Fun fact: I believe every new challenge is an opportunity to learn something new.
-- 
--->
+
